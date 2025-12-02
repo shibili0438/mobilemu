@@ -1,0 +1,52 @@
+.bulb{
+    border: solid 1px black;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    transition: 0.3s;
+    background: transparent;
+}
+
+.current{
+    background: yellow;
+    box-shadow: 1px 1px 1px yellow;
+    border-color: rgb(255, 255, 150);
+}
+
+.mobile-menu{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.mobile-menu span{
+    display: inline-block;
+    height: 15px;
+    width: 90px;
+    background-color: black;
+    position: relative;
+    transition: 0.3s;
+}
+.mobile-menu{
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.mobile-menu.clicked .one{
+    transform: rotate(45deg);
+    top: 8px;
+} 
+
+.mobile-menu.clicked .two{
+    background: transparent;
+    right: 5px;
+}
+.mobile-menu.clicked .three{
+    transform: rotate(-45deg);
+    bottom: 26px;
+}
+
+#menu{
+    padding: 40px 0;
+}
